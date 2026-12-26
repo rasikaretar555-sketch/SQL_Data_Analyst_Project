@@ -1,0 +1,15 @@
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.dmp
+*.dbf
+*.trc
+*.aud
+~$*.xlsx
+~$*.xls
