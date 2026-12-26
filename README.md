@@ -55,7 +55,9 @@ SQL_Data_Analyst_Project/
 - Quantity
 
 ## Author
-[Your Name]
+
+Rasika  
+GitHub: [rasikaretar555-sketch](https://github.com/rasikaretar555-sketch)
 
 ## Purpose
 This project is part of my SQL and Data Analyst learning journey, demonstrating practical SQL querying and business data analysis.
